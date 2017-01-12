@@ -74,3 +74,5 @@
 <p align="center">
   <i>“Eficiência não é pressa — é saber onde gastar energia.”</i>
 </p>
+
+<!-- Hello World -->
